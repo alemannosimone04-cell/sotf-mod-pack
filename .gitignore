@@ -1,0 +1,15 @@
+# Build
+bin/
+obj/
+
+# Download e archivi
+downloads/
+backup*/
+
+# File diagnostici
+scan.txt
+sigs.txt
+inv.txt
+update_postfix.txt
+detour_test.txt
+*.user
