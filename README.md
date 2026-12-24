@@ -7,7 +7,7 @@
 ![Game](https://img.shields.io/badge/game-Sons%20of%20the%20Forest-2ea44f?logo=steam)
 ![BepInEx](https://img.shields.io/badge/loader-BepInEx%206%20(IL2CPP)-bc4c00)
 ![.NET](https://img.shields.io/badge/build-.NET%208%20SDK-512bd4?logo=dotnet)
-![License](https://img.shields.io/badge/use-private-8b949e)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 </div>
 
