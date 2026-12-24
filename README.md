@@ -9,7 +9,7 @@
 ![.NET](https://img.shields.io/badge/build-.NET%208%20SDK-512bd4?logo=dotnet)
 ![License](https://img.shields.io/badge/uso-privato-8b949e)
 
-*Immagina la sgargiante isla • Single player & co-op*
+*• Single player & co-op*
 
 </div>
 
